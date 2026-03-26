@@ -235,32 +235,11 @@ LOG_LEVEL=INFO
 - **Accuracy**: ~95% on standard deepfake datasets
 - **Supported Formats**: MP4, AVI, MOV, PNG, JPEG, BMP
 
-## Contributing
 
-Contributions are welcome! Please follow these steps:
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Acknowledgments
 
 - Built with cutting-edge deep learning frameworks (PyTorch/TensorFlow)
 - Inspired by research in facial manipulation detection
-- Community contributions and feedback
 
-## Contact & Support
-
-For questions, issues, or suggestions, please:
-- Open an issue on GitHub
-- Contact: [Your Contact Info]
 
 ---
-
-**Disclaimer**: This tool is designed for legitimate purposes such as media authentication and content verification. Users are responsible for complying with local laws and regulations regarding deepfake detection and usage.
